@@ -1,0 +1,370 @@
+ * {
+     margin: 0px;
+     padding: 0px;
+     box-sizing: border-box;
+     text-decoration: none;
+     list-style-type: none;
+
+ }
+
+ .background {
+     background-image: url(7c942405473330c3702552f961fb3ab1a5d9ca82.jpg);
+
+     background-size: cover;
+     /* rasmni divga to‘liq joylashtiradi */
+     background-position: center;
+     /* markazga joylash */
+     background-repeat: no-repeat;
+     /* takrorlanmasin */
+     height: 900px;
+
+
+ }
+
+ ul {
+
+     padding-top: 23px;
+     display: flex;
+     justify-content: center;
+     gap: 20px;
+     text-align: center;
+     height: 50px;
+
+ }
+
+
+ .ww {
+     margin-left: -30%;
+ }
+
+ a {
+     text-align: center;
+     font-size: 20px;
+     color: black;
+     transition: all 0.3s ease;
+     text-shadow: 2px 2px 7px gray;
+     display: block;
+ }
+
+ a:hover {
+     color: aqua;
+     transform: scale(1.2);
+ }
+
+ h2 {
+     padding-top: 270px;
+     margin: auto;
+     text-align: center;
+     color: rgba(13, 48, 44, 1);
+     margin-bottom: 20px;
+     font-size: 100px;
+ }
+
+ .rasmsuka {
+     margin-left: 50%;
+     margin-top: 350px;
+ }
+
+ .p1 {
+
+     margin: auto;
+     text-align: center;
+     color: rgba(13, 48, 44, 1)
+ }
+
+ .box {
+     display: flex;
+     justify-content: space-evenly;
+ }
+
+ .text {
+     display: flex;
+     align-items: start;
+     width: 350px;
+ }
+
+ h3 {
+     padding-top: 65px;
+     padding-bottom: 50px;
+     text-align: center;
+     margin: auto;
+     font-size: 40px;
+     color: black;
+ }
+
+ .boxy {
+
+     margin: auto;
+     display: flex;
+     gap: 30px;
+     justify-content: space-evenly;
+ }
+
+ .boxy {
+
+     margin-top: 50px;
+     width: 980px;
+
+ }
+
+ .textwo {
+     align-items: flex-start;
+     width: 300px;
+ }
+
+ .papa {
+     display: flex;
+     justify-content: space-evenly;
+ }
+
+ body {
+     background-color: rgba(255, 255, 255, 1);
+ }
+
+ .p2 {
+     width: 450px;
+ }
+
+ h4 {
+     font-size: 35px;
+     margin-bottom: 30px;
+ }
+
+ .diddy {
+     margin: auto;
+     padding-top: 23px;
+     display: flex;
+     justify-content: flex-start;
+     gap: 20px;
+     width: 900px;
+     height: 50px;
+     font-size: larger;
+     margin-bottom: 50px;
+
+ }
+
+
+ .rasmm {
+     display: block;
+     margin: auto;
+     margin-bottom: 50px;
+ }
+
+ button {
+     margin: auto;
+     border: 1px solid black;
+     height: 50px;
+     width: 200px;
+     font-size: 15px;
+     background-color: white;
+     margin: auto;
+     display: block;
+     margin-bottom: 100px;
+     transition: all 0.3s;
+ }
+
+ button:hover {
+     background-color: lightblue;
+     transform: scale(1.2);
+ }
+
+ .p3 {
+     font-size: 27px;
+     text-align: center;
+ }
+
+ .p4 {
+     margin-left: 60%;
+     font-size: 9px;
+     margin-bottom: 70px;
+ }
+
+ .rasm2 {
+     margin: auto;
+     display: block;
+ }
+
+ span {
+     font-size: 35px;
+ }
+
+ li {
+     font-size: 9px;
+ }
+
+ .bigge {
+     background-image: url(0d7a7eb0067fc4326280e89d37865c73286dfa6a.jpg);
+     background-size: cover;
+     /* rasmni divga to‘liq joylashtiradi */
+     background-position: center;
+     /* markazga joylash */
+     background-repeat: no-repeat;
+     /* takrorlanmasin */
+     height: 700px;
+ }
+
+ .bigge::after {
+     background: rgba(0, 0, 0, 0.5);
+     /* qora overlay */
+
+ }
+
+
+ .p5 {
+     padding-top: 300px;
+     margin-left: 55%;
+     font-size: 35px;
+     width: 330px;
+     color: white;
+
+ }
+
+ .span2 {
+
+     color: white;
+     font-size: 13px;
+
+ }
+
+ .span3 {
+     color: white;
+ }
+
+ .papa2 {
+     gap: 9px;
+     display: flex;
+     justify-content: space-evenly;
+     justify-content: center;
+     align-items: flex-end;
+ }
+
+ .nuqta {
+     margin-top: 200px;
+     height: 10px;
+     width: 10px;
+     border: 1px solid black;
+     border-radius: 30px;
+     background-color: white;
+     transition: all 0.3s;
+ }
+
+ .nuqta:hover {
+     background-color: aqua;
+     transform: scale(1.2);
+ }
+
+ .rasm3 {
+     margin: auto;
+     display: block;
+     margin-bottom: 25px;
+ }
+
+ .rasm3text {
+     margin: auto;
+     display: flex;
+     justify-content: space-around;
+     width: 900px;
+ }
+
+ .span4 {
+     color: black;
+     font-size: 9px;
+ }
+
+ .papa3 {
+     align-items: center;
+     justify-content: space-evenly;
+
+     margin: auto;
+     display: flex;
+     width: 930px;
+     gap: 60px;
+     margin-bottom: 200px;
+ }
+
+ .son {
+
+     height: 400px;
+     width: 300px;
+     border: 1px solid gray;
+     box-shadow: 0.5px 0.5px 1px 1px gray;
+ }
+
+ h5 {
+     text-align: center;
+     font-size: 22px;
+     margin: auto;
+     margin-top: 5px;
+     margin-bottom: 10px;
+ }
+
+
+ .p6 {
+     width: 260px;
+ }
+
+ .fram {
+     margin: auto;
+     display: block;
+     margin-bottom: 120px;
+ }
+
+ label {
+
+     color: rgba(0, 178, 160, 1);
+ }
+
+ input {
+     width: 350px;
+     border: none;
+     /* barcha chiziqlarni olib tashlaydi */
+     border-bottom: 2px solid gray;
+     /* faqat pastki chiziq qoladi */
+     outline: none;
+     /* bosilganda ko‘rinadigan default chiziqni olib tashlaydi */
+     font-size: 18px;
+     padding: 5px;
+
+ }
+
+ .papa4 {
+     display: flex;
+     justify-content: space-evenly;
+     margin-bottom: 100px;
+     width: 1000px;
+     margin: auto;
+
+ }
+
+ .p7 {
+     width: 200px;
+     color: rgba(0, 178, 160, 1);
+ }
+
+ .p8 {
+
+     font-size: 20px;
+ }
+
+ .son2 {
+     width: 400px;
+ }
+
+ .fart {
+     display: flex;
+     align-items: end;
+     justify-content: center;
+     gap: 30px;
+     margin-bottom: 100px;
+ }
+
+ .ww2 {
+     display: block;
+     margin: auto;
+
+ }
+
+ footer {
+     height: 100px;
+     background-color: rgba(0, 178, 160, 1);
+ }
